@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HotCar Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f7;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 18px;
+            opacity: 0.95;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e5ea;
+        }
+        
+        .section h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin: 20px 0 10px;
+        }
+        
+        .section p {
+            font-size: 16px;
+            color: #424245;
+            margin-bottom: 15px;
+        }
+        
+        .section ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .section li {
+            font-size: 16px;
+            color: #424245;
+            margin-bottom: 8px;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: #f9f9fb;
+            border-radius: 12px;
+        }
+        
+        .faq-item h4 {
+            font-size: 17px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 10px;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            border: 2px solid #667eea40;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .contact-box h3 {
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        
+        .contact-box a {
+            color: #667eea;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f9f9fb;
+            color: #86868b;
+            font-size: 14px;
+            border-top: 1px solid #e5e5ea;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 26px;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .section h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>HotCar Support</h1>
+            <p>We're here to help you get the most out of your vehicle warm-up experience</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2>About HotCar</h2>
+                <p>HotCar is a smart vehicle pre-heating timer designed for cold climates, helping you save time and keep your vehicle in optimal condition during winter months. Our app supports multiple vehicle brands including Tesla, Ford, GM, and Toyota with remote climate control capabilities.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Frequently Asked Questions</h2>
+                
+                <div class="faq-item">
+                    <h4>How do I connect my vehicle to HotCar?</h4>
+                    <p>Go to Settings → Add Vehicle, select your vehicle brand, and enter your vehicle account credentials. We use secure OAuth authentication and never store your password on our servers.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Which vehicle brands are supported?</h4>
+                    <p>We currently support Tesla, Ford, GM, and Toyota vehicles with factory remote start capabilities. More brands will be added in future updates.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>How accurate is the warm-up time calculation?</h4>
+                    <p>Our algorithm uses real-time weather data, your vehicle type, and historical performance data to provide accurate warm-up time estimates. You can also manually adjust the timer as needed.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Do I need an internet connection to use HotCar?</h4>
+                    <p>Internet connection is required for remote vehicle control and weather data. If no internet is available, HotCar will work as a standalone timer with default settings.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Why isn't my vehicle connecting?</h4>
+                    <p>Please check:
+                        <ul>
+                            <li>Your vehicle account credentials are correct</li>
+                            <li>Your vehicle has an active internet connection</li>
+                            <li>You have enabled remote access in your vehicle settings</li>
+                            <li>Your API token is not expired</li>
+                        </ul>
+                    </p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>How do I enable widget support?</h4>
+                    <p>Long press on your home screen, tap the "+" button, search for "HotCar", and select the widget size you want to add. The widget shows current timer status and remaining time.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h4>Is my data secure?</h4>
+                    <p>Yes. We use industry-standard encryption for all data transmission and store your API tokens securely in your device's keychain. We never share your personal data with third parties.</p>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Troubleshooting</h2>
+                <h3>Timer not starting</h3>
+                <p>Ensure you have added at least one vehicle in the app settings. If using remote control, verify your vehicle connection status and internet connection.</p>
+                
+                <h3>Remote control not working</h3>
+                <p>Try logging out and back into your vehicle account. Make sure your vehicle is within cellular coverage and remote start is enabled in your vehicle's official app first.</p>
+                
+                <h3>Weather data not updating</h3>
+                <p>Check that location services are enabled for HotCar in your device Settings → Privacy & Security → Location Services.</p>
+                
+                <h3>Notifications not working</h3>
+                <p>Go to Settings → Notifications → HotCar and ensure notifications are enabled. Check that your device is not in Do Not Disturb mode.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Contact Support</h2>
+                <div class="contact-box">
+                    <h3>Need further assistance?</h3>
+                    <p>Our support team is available to help you with any questions or issues.</p>
+                    <p style="margin-top: 15px;">Email us at:</p>
+                    <a href="mailto:iocompile67692@gmail.com">iocompile67692@gmail.com</a>
+                    <p style="margin-top: 15px; font-size: 14px; color: #6e6e73;">We typically respond within 24 hours on business days.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 HotCar. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
